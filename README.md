@@ -131,4 +131,4 @@ http://127.0.0.1:5000
 
 ## 👨‍💻 Autor
 
-Desenvolvido por ViniKibaa como projeto de Aprendizado Supervisionado utilizando Python e Machine Learning.
+Desenvolvido por ViniKiba e Amigos como projeto de Aprendizado Supervisionado utilizando Python e Machine Learning.
